@@ -1,6 +1,6 @@
 # Contributing
 
-Want a new feature?  Found a bug?  Want to contribution more documentation, a translation perhaps?
+Want a new feature?  Found a bug?  Want to contribute more documentation or a translation perhaps?
 
 KiwiPy is fully open-source and we welcome contributions with open arms.
 
@@ -10,7 +10,7 @@ Here's a short guide on how to contribute.
 
 1. Fork the kiwiPy repository
 2. `git clone` your fork to your local machine
-3. Install kiwiPy with development libraries: `pip install -e .[dev]`
+3. Install kiwiPy with development libraries: `pip install -e .[pre-commit,tests]`
 4. Create a new branch for your contribution:
 ```
 git checkout develop
@@ -38,7 +38,7 @@ pre-commit install
 This will cause the hooks to be executed at every commit on new files.  You can also trigger a manual run using:
 
 ```
-pre-commit run
+pre-commit run --all
 ```
 
 ## 4. Create a merge request

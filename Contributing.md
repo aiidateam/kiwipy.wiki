@@ -10,7 +10,7 @@ Here's a short guide on how to contribute.
 
 1. Fork the kiwiPy repository
 2. `git clone` your fork to your local machine
-3. Install kiwiPy with development libraries: `pip install -e .[pre-commit,tests]`
+3. Install kiwiPy with development libraries: `pip install -e .[rmq,pre-commit,tests]`
 4. Create a new branch for your contribution:
 ```
 git checkout develop
